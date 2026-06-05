@@ -1,0 +1,11 @@
+venv/
+backend/venv/
+
+frontend/node_modules/
+
+__pycache__/
+
+backend/users.db
+backend/uploads/
+
+.env
